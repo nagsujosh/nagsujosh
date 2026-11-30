@@ -130,11 +130,6 @@ Outside research, you'll usually find me playing **squash**, cooking, playing **
 
 ---
 
-## 📊 GitHub
-
-![GitHub Stats](https://github-stats.sujoshnag.com/stats/classic/nagsujosh?accent=f43f5e)
-
----
 
 I'm happy to connect about **robot learning, imitation learning, dynamics, safe autonomy, or research collaboration**.
 
